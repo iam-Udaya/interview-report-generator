@@ -1,0 +1,34 @@
+{
+  "name": "prepai",
+  "version": "1.0.0",
+  "description": "Production-Ready Full Stack Gen AI Job Preparation Web Application",
+  "keywords": [
+    "ai",
+    "genai",
+    "fullstack"
+  ],
+  "license": "ISC",
+  "author": "Udaya Bhanu Rath",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "npx nodemon server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.11.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.3",
+    "multer": "^2.2.0",
+    "pdf-parse": "^2.4.5",
+    "puppeteer": "^25.3.0",
+    "zod": "^4.4.3",
+    "zod-to-json-schema": "^3.25.2"
+  }
+}

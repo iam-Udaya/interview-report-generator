@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+
+**/ai2.service.js
+**/temp.js
+**/Home2.jsx
